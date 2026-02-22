@@ -1,0 +1,16 @@
+# Medical Report System - InfinityFree Compatible
+
+# Prevent directory browsing
+Options -Indexes
+
+# Set default pages
+DirectoryIndex login.php index.php
+
+# Protect config file
+<Files "config.php">
+    Deny from all
+</Files>
+
+<Files "sample_database.sql">
+    Deny from all
+</Files>
